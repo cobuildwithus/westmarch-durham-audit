@@ -1,0 +1,12 @@
+{
+  "slug": "durham-audit",
+  "nodeId": "durham-audit",
+  "title": "Durham spending audit",
+  "shortLabel": "Durham audit",
+  "question": "Where does Durham's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-durham-audit",
+  "benchmarkToolsSha": null
+}
